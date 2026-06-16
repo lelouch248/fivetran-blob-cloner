@@ -1,0 +1,31 @@
+{
+  "target_env": "tst",
+  "expected_file_count": 21,
+
+  "group_id": "REPLACE_WITH_TST_FIVETRAN_GROUP_ID",
+  "schema": "REPLACE_WITH_TST_DESTINATION_SCHEMA",
+  "table_group_name": "REPLACE_WITH_TST_TABLE_GROUP_NAME",
+
+  "container_name": "REPLACE_WITH_TST_AZURE_CONTAINER_NAME",
+  "prefix": "REPLACE_WITH_TST_BASE_FOLDER_PATH_OR_EMPTY_STRING",
+
+  "auth_method": "CONNECTION_STRING",
+  "connection_string_env_var": "TST_AZURE_BLOB_CONNECTION_STRING",
+
+  "destination_schema_names": "SOURCE_NAMING",
+  "schedule_type": "manual",
+  "paused": true,
+  "pause_after_trial": false,
+  "run_setup_tests": true,
+  "sync_frequency": 1440,
+
+  "destination_configuration": {
+    "virtual_warehouse": "REPLACE_WITH_TST_SNOWFLAKE_WAREHOUSE_OR_DELETE_THIS_FIELD"
+  },
+
+  "config_overrides": {
+  },
+
+  "config_secret_env_vars": {
+  }
+}
